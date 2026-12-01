@@ -1,2 +1,2 @@
 # sayrift
-Fast, private, open-source voice dictation for Windows. Offline-first, bilingual, customizable, and built for everyday use.
+Fast, private, multilingual voice dictation for Windows. Local-first, hardware-adaptive, extensible, and free to use.
